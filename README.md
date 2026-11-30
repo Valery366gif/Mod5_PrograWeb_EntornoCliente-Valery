@@ -578,6 +578,95 @@ Archivos: `UA1/S06/` · `luz-clara/js/` · `casa-tomillo/js/`
 
 </details>
 
+<details>
+<summary>▼<b>Clase 08 · 24/11/2026 · Funciones</b></summary>
+
+**¿Qué muestra?** (prediga y luego compruebe en la consola)
+
+| # | Código | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `let a = 1; function f() { let a = 2; return a; } f()` |  |  |
+| 2 | `(después de lo anterior) a` |  |  |
+| 3 | `function g() { let b = 5; } g(); b` |  |  |
+| 4 | `const doble = (n) => n * 2; doble(4)` |  |  |
+| 5 | `[1, 2, 3].map((n) => n * 10).join(", ")` |  |  |
+| 6 | `[5, 8, 2].filter((n) => n > 4).length` |  |  |
+| 7 | `const s = (x, y) => x + y; s(2)` |  |  |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Declaro una función y la llamo con argumentos. | | |
+| Uso return y entiendo qué pasa si falta. | | |
+| Escribo una función flecha. | | |
+| Valido los parámetros antes de calcular. | | |
+| Distingo una variable global de una local. | | |
+| Uso forEach, map y filter con un callback. | | |
+| Reconozco un closure y predigo su salida. | | |
+
+</details>
+
+<details>
+<summary>▼<b>Clase 10 · 26/11/2026 · El DOM: árbol de nodos y selectores</b></summary>
+
+**El árbol de UA2/S10/arbol/index.html** (complete con ├─ y └─)
+
+```text
+body
+├─ 
+```
+
+**¿Qué muestra?** (UA2/S10/predice: prediga y luego compruebe)
+
+| # | Código | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `document.getElementById("titulo").textContent` |  |  |
+| 2 | `document.getElementsByClassName("plato").length` |  |  |
+| 3 | `document.querySelector(".plato").textContent` |  |  |
+| 4 | `document.querySelectorAll("li")[1].textContent` |  |  |
+| 5 | `document.getElementById("precio").parentElement.tagName` |  |  |
+| 6 | `p.textContent (después del innerHTML)` |  |  |
+| 7 | `document.getElementById("precio") (después del innerHTML)` |  |  |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Explico qué es el DOM y dibujo un árbol de nodos. | | |
+| Busco un nodo por id y con querySelector. | | |
+| Busco varios por clase, etiqueta, name y con querySelectorAll. | | |
+| Distingo textContent de innerHTML. | | |
+| Creo un nodo y lo agrego con append. | | |
+| Cambio la vista de la miniaplicación sin tocar el modelo. | | |
+
+</details>
+
+<details>
+<summary>▼<b>Clase 12 · 30/11/2026 · Eventos</b></summary>
+
+**¿Qué pasa?** (prediga y luego compruebe en su sitio)
+
+| # | Situación | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `boton.addEventListener("click", avisar())` |  |  |
+| 2 | `boton.addEventListener("onclick", avisar)` |  |  |
+| 3 | `form.addEventListener("submit", () => { … }) sin preventDefault` |  |  |
+| 4 | `Doble clic en un título de clic.js` |  |  |
+| 5 | `"7" + 1 al leer personas sin Number` |  |  |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Registro un evento con addEventListener. | | |
+| Uso el objeto evento (type, target, key) y preventDefault. | | |
+| Uso eventos de mouse: click, dblclick, mouseover, mouseout. | | |
+| Uso eventos de teclado: keydown y keyup. | | |
+| Uso input, change y submit en un formulario. | | |
+| Conecto un formulario con el controlador de la miniaplicación. | | |
+
+</details>
 
 
 > 📌 **AQUÍ SE PEGAN LOS BLOQUES NUEVOS.** Pegue el bloque de cada clase (desde `<details>` hasta `</details>`) justo **arriba** de este aviso. El aviso queda siempre al final de la sección.
