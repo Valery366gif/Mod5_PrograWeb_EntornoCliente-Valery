@@ -708,6 +708,58 @@ body
 
 </details>
 
+<details>
+<summary>▼<b>Clase 13 · 02/12/2026 · Estilos con JavaScript</b></summary>
+
+**¿Qué muestra?** (UA2/S13/predice: prediga y luego compruebe)
+
+| # | Código | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `c.style.color (el color viene del <style>)` |  |  |
+| 2 | `c.style.color después de c.style.color = "red"` |  |  |
+| 3 | `c.classList.toggle("activa") (no la tiene)` |  |  |
+| 4 | `c.classList.contains("activa")` |  |  |
+| 5 | `c.classList.toggle("activa") otra vez` |  |  |
+| 6 | `c.className después de add("x") dos veces` |  |  |
+| 7 | `document.body.children.length después de c.style.display = "none"` |  |  |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Cambio propiedades de caja, texto, color y fondo con style. | | |
+| Oculto y muestro con display y muevo con position. | | |
+| Uso classList.add, remove, toggle y contains. | | |
+| Explico por qué conviene classList para los estados. | | |
+| Uso transition en el CSS para animar un cambio de clase. | | |
+
+</details>
+
+<details>
+<summary>▼<b>Clase 14 · 03/12/2026 · Estados de controles</b></summary>
+
+**¿Qué muestra?** (UA2/S14/predice: prediga y luego compruebe)
+
+| # | Código | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `a.checked (marcado en el HTML)` |  |  |
+| 2 | `a.checked después de b.checked = true` |  |  |
+| 3 | `s.value y s.selectedIndex al cargar` |  |  |
+| 4 | `s.value y s.selectedIndex después de s.value = "z"` |  |  |
+| 5 | `cambios después de c.checked = true (¿dispara change?)` |  |  |
+| 6 | `clics después de btn.click() (btn está disabled)` |  |  |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Leo y cambio checked en radio y checkbox. | | |
+| Encuentro el radio marcado de un grupo. | | |
+| Uso value, selectedIndex y options de un select. | | |
+| Habilito y deshabilito controles con disabled. | | |
+| Sé que asignar desde JS no dispara change y uso reset. | | |
+
+</details>
 
 > 📌 **AQUÍ SE PEGAN LOS BLOQUES NUEVOS.** Pegue el bloque de cada clase (desde `<details>` hasta `</details>`) justo **arriba** de este aviso. El aviso queda siempre al final de la sección.
 
