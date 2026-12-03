@@ -1,0 +1,39 @@
+//cotizador.js - estimado en vivo y en boton de envio
+//parte A. EStimula en vivo 
+
+
+//recargos por lugar como objeto
+const recargos = { estudio: 0, exteriores: 10000, domicilio: 15000 };
+//los tres radio del grupo
+const radiosLugar = document.getElementsByName("lugar");
+//Creamos un párrafo nuevo
+const estimado = document.createElement("p");
+estimado.className = "estimado";
+//agrega el grupo de opciones
+document.querySelector(".grupo-opciones").append(estimado);
+//Devuelve el value del radio marcado
+function lugarElegido() {
+ for (const r of radiosLugar) {
+  //recorre y verificea la opcion 
+  if(r.checked){
+    return r.Value;
+  }
+ }
+ return "";
+}
+
+//calculos del estimado (precio del tipo + recargo del lugar)
+function calcularEstimado() {
+  const base = preciosTipo[tipoSesion.value];
+  const lugar = lugarElegido();
+  if (base === undefined || lugar === "") {
+    estimado.textContent = "Elija el tipo y el lugar para ver el estimado";
+    return;
+  }
+  const totalE = base + recargos[lugar];
+  estimado.textContent = `Estimado: ¢${totalE.toLocaleString("es-CR")}`;
+  console.log(`Estimado: ${tipoSesion} + ${lugar} = ${totalE}`);
+}
+tipoSesion.addEventListener("change", calcularEstimado);
+radiosLugar.forEach((r) => r.addEventListener("change", calcularEstimado));
+calcularEstimado();

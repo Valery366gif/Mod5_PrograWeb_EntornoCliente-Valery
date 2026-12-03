@@ -2,24 +2,30 @@
 
 // El <form> que está dentro de <section id="solicitud">
 const formulario = document.querySelector("#solicitud form");
+
 // La lista «Tipo de sesión» (<select id="tipo">)
 const tipoSesion = document.getElementById("tipo");
+
 // Precio de cada tipo; los nombres son los value de las <option>
 const preciosTipo = { retrato: 45000, producto: 30000, evento: 120000 };
 
 // PARTE A · Texto de ayuda con el precio, debajo de la lista
 const ayudaTipo = document.createElement("small");
+
 // La clase CSS de los textos de ayuda del formulario
 ayudaTipo.className = "campo-ayuda";
+
 // Se agrega al padre del select (el <p class="campo">)
 tipoSesion.parentElement.append(ayudaTipo);
+
 // "change": la persona eligió otra opción de la lista
 tipoSesion.addEventListener("change", () => {
   // Precio de la opción elegida (undefined si es «Seleccione…»)
+
   const precio1 = preciosTipo[tipoSesion.value];
   if (precio1 === undefined) {
-    ayudaTipo.textContent = "";   // sin precio: se borra la ayuda
-    return;                        // y termina el callback
+    ayudaTipo.textContent = ""; // sin precio: se borra la ayuda
+    return; // y termina el callback
   }
   ayudaTipo.textContent = `Desde ₡${precio1.toLocaleString("es-CR")}`;
 });
