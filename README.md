@@ -761,6 +761,60 @@ body
 
 </details>
 
+<details>
+<summary>▼<b>Clase 15 · 04/12/2026 · JSON y almacenamiento local</b></summary>
+
+**¿Qué muestra?** (UA2/S15/predice: prediga y luego compruebe)
+
+| # | Código | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `JSON.stringify({ a: 1, b: "dos" })` |  |  |
+| 2 | `typeof JSON.stringify(o)` |  |  |
+| 3 | `JSON.parse('{"x": 5}').x + 1` |  |  |
+| 4 | `localStorage.getItem("n") + 1 (se guardó 7)` |  |  |
+| 5 | `Number(localStorage.getItem("n")) + 1` |  |  |
+| 6 | `localStorage.getItem("nada")` |  |  |
+| 7 | `JSON.stringify([1, "a", true])` |  |  |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Escribo un JSON válido y lo reviso con un validador. | | |
+| Convierto objetos a texto con JSON.stringify y de vuelta con JSON.parse. | | |
+| Guardo y leo datos con setItem y getItem, revisando null. | | |
+| Guardo un vector de objetos en localStorage con JSON. | | |
+| Explico la diferencia entre localStorage, sessionStorage y cookies. | | |
+
+</details>
+
+<details>
+<summary>▼<b>Clase 16 · 07/12/2026 · Servicios web y geolocalización</b></summary>
+
+**¿Qué muestra?** (UA2/S16/predice, con `const v = [5, 12, 8, 3];`)
+
+| # | Código | Mi predicción | Comprobado |
+|---|---|---|---|
+| 1 | `v.find((x) => x > 6)` |  |  |
+| 2 | `v.filter((x) => x > 6)` |  |  |
+| 3 | `v.map((x) => x * 2)` |  |  |
+| 4 | `v.reduce((s, x) => s + x, 0)` |  |  |
+| 5 | `v.find((x) => x > 20)` |  |  |
+| 6 | `v.slice().sort((a, b) => a - b)` |  |  |
+| 7 | `v (después de la 6)` |  |  |
+
+**Autoevaluación**
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Elijo entre find, filter, map, reduce y sort según lo que quiero obtener. | | |
+| Encadeno métodos (filter + sort, filter + map). | | |
+| Leo un archivo JSON con fetch y uso los datos dentro de then. | | |
+| Explico por qué la respuesta de fetch llega después. | | |
+| Pido la ubicación con getCurrentPosition y programo el error. | | |
+
+</details>
+
 > 📌 **AQUÍ SE PEGAN LOS BLOQUES NUEVOS.** Pegue el bloque de cada clase (desde `<details>` hasta `</details>`) justo **arriba** de este aviso. El aviso queda siempre al final de la sección.
 
 ---
