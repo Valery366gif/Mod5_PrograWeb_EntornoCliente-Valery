@@ -1,0 +1,31 @@
+/* Estados visuales*/
+
+/*Ejercicio 1: estado del grupo*/
+.grupo-abierto {
+  color: var(--verde);
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+.grupo-lleno {
+  color: var(--terracota);
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+.aviso-error {
+  background-color: #fde2e2;
+  border-left-color: #c0392b;
+  color: #7b1f1f;
+}
+
+/* Ejercicio 2: filas de la tabla */
+.encima td,
+.encima th {
+  background-color: var(--crema-alt);
+  transition: background-color 0.25s ease;
+}
+.seleccionada td,
+.seleccionada th {
+  background-color: var(--verde);
+  color: var(--blanco);
+  transition: background-color 0.25s ease;
+}

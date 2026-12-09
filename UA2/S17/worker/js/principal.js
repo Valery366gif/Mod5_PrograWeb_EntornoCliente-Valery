@@ -11,7 +11,7 @@
     contador.textContent = `Clic aquí: ${clics}`; 
   }); 
     
-  // ---------- PARTE A (ya está lista): SIN worker 
+  // PARTE A (ya está lista): SIN worker 
   function esPrimo(n) { 
     for (let d = 2; d * d <= n; d++) { 
       if (n % d === 0) return false; 
@@ -30,7 +30,7 @@
     console.log(resultado.textContent); 
   }); 
     
-  // ---------- PARTE B (la escribe usted): CON worker 
+  // PARTE B (la escribe usted): CON worker 
   // Escriba aquí la PARTE B
 document.getElementById("con-worker").addEventListener("click", () => {
  const inicio = Date.now();
