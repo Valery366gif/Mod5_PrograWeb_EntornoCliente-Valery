@@ -1,0 +1,21 @@
+{
+  "negocio": "Salón Brillo",
+  "servicios": [
+    { "codigo": "SB-01", "nombre": "Corte de cabello", "categoria": "cabello",
+      "precio": 8000, "disponible": true, "destacado": false },
+    { "codigo": "SB-02", "nombre": "Tinte completo", "categoria": "cabello",
+      "precio": 25000, "disponible": true, "destacado": false },
+    { "codigo": "SB-03", "nombre": "Alisado", "categoria": "cabello",
+      "precio": 35000, "disponible": false, "destacado": false },
+    { "codigo": "SB-04", "nombre": "Manicure", "categoria": "unas",
+      "precio": 7000, "disponible": true, "destacado": true },
+    { "codigo": "SB-05", "nombre": "Pedicure", "categoria": "unas",
+      "precio": 9000, "disponible": true, "destacado": false },
+    { "codigo": "SB-06", "nombre": "Uñas acrílicas", "categoria": "unas",
+      "precio": 15000, "disponible": true, "destacado": false },
+    { "codigo": "SB-07", "nombre": "Maquillaje social", "categoria": "maquillaje",
+      "precio": 18000, "disponible": true, "destacado": false },
+    { "codigo": "SB-08", "nombre": "Maquillaje de novia", "categoria": "maquillaje",
+      "precio": 40000, "disponible": false, "destacado": false }
+  ]
+}
